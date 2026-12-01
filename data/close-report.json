@@ -1,8 +1,8 @@
 {
   "schema_version": "4.0-clean",
   "report_type": "close",
-  "report_date": "2026-11-30",
-  "generated_at": "2026-11-30 23:21 UTC",
+  "report_date": "2026-12-01",
+  "generated_at": "2026-12-01 09:52 UTC",
   "report_window": "Automated market brief",
   "market_regime": "Constructive risk-on",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
@@ -61,19 +61,19 @@
     "סטטוס המסחר בארה\"ב כרגע: closed.",
     "תמונת המדדים כרגע: S&P proxy +0.63%, Nasdaq proxy +1.10%, Dow proxy -0.03%, Russell proxy -0.07%.",
     "VIX עומד על 23.81.",
-    "תמונת breadth מה-snapshot: gainers 20 מול losers 20.",
-    "כותרת בולטת שנקלטה: Families divided as Estonia shuts border with Russia - Reuters"
+    "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
+    "כותרת בולטת שנקלטה: EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Families divided as Estonia shuts border with Russia - Reuters",
-    "Black Friday sales point to a strong holiday season for our favorite retail stocks",
-    "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say - Reuters",
-    "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-    "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
-    "Toyflation? US holiday shoppers face rare price rises for playthings - Reuters"
+    "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters",
+    "Israel's Eisenkot speaks with Trump as coalition talks gain steam - Reuters",
+    "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports - Reuters",
+    "Indian rupee climbs past 92/USD as tide turns among speculators, hedgers - Reuters",
+    "Asia's factory activity expands, outlook clouded by AI uncertainty - Reuters",
+    "Asia tech shares edge higher, dollar supported with AI, Fed risks in focus - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
