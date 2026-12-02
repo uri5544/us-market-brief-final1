@@ -2,9 +2,9 @@
   "schema_version": "4.0-clean",
   "report_type": "close",
   "report_date": "2026-12-02",
-  "generated_at": "2026-12-02 07:55 UTC",
+  "generated_at": "2026-12-02 16:44 UTC",
   "report_window": "Automated market brief",
-  "market_regime": "Constructive risk-on",
+  "market_regime": "Balanced / neutral",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
   "hero_title": "Closing market brief",
   "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
@@ -26,27 +26,27 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "+0.84%",
-      "tone": "pos"
+      "value": "-0.06%",
+      "tone": "neg"
     },
     {
       "label": "Nasdaq proxy",
-      "value": "+1.80%",
-      "tone": "pos"
+      "value": "-0.69%",
+      "tone": "neg"
     },
     {
       "label": "Dow proxy",
-      "value": "+0.34%",
+      "value": "+0.73%",
       "tone": "pos"
     },
     {
       "label": "Russell proxy",
-      "value": "+0.70%",
+      "value": "+0.39%",
       "tone": "pos"
     },
     {
       "label": "VIX",
-      "value": "21.96",
+      "value": "19.26",
       "tone": "blue"
     },
     {
@@ -57,23 +57,23 @@
   ],
   "summary": [
     "זהו דוח סגירה אוטומטי במבנה אחיד.",
-    "מצב השוק לפי מנוע הניקוד: Constructive risk-on (score 2).",
-    "סטטוס המסחר בארה\"ב כרגע: closed.",
-    "תמונת המדדים כרגע: S&P proxy +0.84%, Nasdaq proxy +1.80%, Dow proxy +0.34%, Russell proxy +0.70%.",
-    "VIX עומד על 21.96.",
-    "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "כותרת בולטת שנקלטה: Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet"
+    "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score 0).",
+    "סטטוס המסחר בארה\"ב כרגע: open.",
+    "תמונת המדדים כרגע: S&P proxy -0.06%, Nasdaq proxy -0.69%, Dow proxy +0.73%, Russell proxy +0.39%.",
+    "VIX עומד על 19.26, ותשואת אג\"ח ארה\"ב ל-10 שנים על 4.93%.",
+    "תמונת breadth מה-snapshot: gainers 20 מול losers 20.",
+    "כותרת בולטת שנקלטה: 3 questions Salesforce must answer to get its stock moving higher again"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-    "For King Dollar, big tech is friend, and foe - Reuters",
-    "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
-    "Oil prices extend gains on shipping attacks in Strait of Hormuz - Reuters",
-    "Bannon says Stephen Miller's rise signals return to MAGA roots, tougher immigration push - Reuters",
-    "COMMENTARY: US inflation could soon hit 2%, but be careful what you wish for - Reuters"
+    "3 questions Salesforce must answer to get its stock moving higher again",
+    "Here's why apartment rents heated up during the slowest month of the year",
+    "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions - Reuters",
+    "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
+    "UAE pulls out of Sudan peace group as efforts to end war falter - Reuters",
+    "Three children killed in blast in Pakistan, authorities say - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
@@ -84,8 +84,6 @@
     "data_freshness": "live fields only",
     "generator": "scripts/generate_reports.py",
     "environment": "github-actions",
-    "scoring_reasons": [
-      "Index proxies positive"
-    ]
+    "scoring_reasons": []
   }
 }
