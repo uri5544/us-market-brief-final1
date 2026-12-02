@@ -1,8 +1,8 @@
 {
   "schema_version": "4.0-clean",
   "report_type": "open",
-  "report_date": "2026-12-01",
-  "generated_at": "2026-12-01 09:52 UTC",
+  "report_date": "2026-12-02",
+  "generated_at": "2026-12-02 07:55 UTC",
   "report_window": "Automated market brief",
   "market_regime": "Constructive risk-on",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
@@ -26,32 +26,32 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "+0.63%",
+      "value": "+0.84%",
       "tone": "pos"
     },
     {
       "label": "Nasdaq proxy",
-      "value": "+1.10%",
+      "value": "+1.80%",
       "tone": "pos"
     },
     {
       "label": "Dow proxy",
-      "value": "-0.03%",
-      "tone": "neg"
+      "value": "+0.34%",
+      "tone": "pos"
     },
     {
       "label": "Russell proxy",
-      "value": "-0.07%",
-      "tone": "neg"
+      "value": "+0.70%",
+      "tone": "pos"
     },
     {
       "label": "VIX",
-      "value": "23.81",
+      "value": "21.96",
       "tone": "blue"
     },
     {
       "label": "US10Y",
-      "value": "4.94%",
+      "value": "4.93%",
       "tone": "blue"
     }
   ],
@@ -59,21 +59,21 @@
     "זהו דוח פתיחה אוטומטי במבנה אחיד.",
     "מצב השוק לפי מנוע הניקוד: Constructive risk-on (score 2).",
     "סטטוס המסחר בארה\"ב כרגע: closed.",
-    "תמונת המדדים כרגע: S&P proxy +0.63%, Nasdaq proxy +1.10%, Dow proxy -0.03%, Russell proxy -0.07%.",
-    "VIX עומד על 23.81.",
+    "תמונת המדדים כרגע: S&P proxy +0.84%, Nasdaq proxy +1.80%, Dow proxy +0.34%, Russell proxy +0.70%.",
+    "VIX עומד על 21.96.",
     "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "כותרת בולטת שנקלטה: EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters"
+    "כותרת בולטת שנקלטה: Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters",
-    "Israel's Eisenkot speaks with Trump as coalition talks gain steam - Reuters",
-    "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports - Reuters",
-    "Indian rupee climbs past 92/USD as tide turns among speculators, hedgers - Reuters",
-    "Asia's factory activity expands, outlook clouded by AI uncertainty - Reuters",
-    "Asia tech shares edge higher, dollar supported with AI, Fed risks in focus - Reuters"
+    "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+    "For King Dollar, big tech is friend, and foe - Reuters",
+    "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+    "Oil prices extend gains on shipping attacks in Strait of Hormuz - Reuters",
+    "Bannon says Stephen Miller's rise signals return to MAGA roots, tougher immigration push - Reuters",
+    "COMMENTARY: US inflation could soon hit 2%, but be careful what you wish for - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
