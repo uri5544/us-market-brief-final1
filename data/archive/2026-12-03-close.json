@@ -1,0 +1,106 @@
+{
+  "schema_version": "4.0-clean",
+  "report_type": "close",
+  "report_date": "2026-12-03",
+  "generated_at": "2026-12-03 12:31 UTC",
+  "report_window": "Automated market brief",
+  "market_regime": "Balanced / neutral",
+  "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
+  "hero_title": "Closing market brief",
+  "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
+  "movers_title": "Live movers",
+  "badges": [
+    {
+      "label": "LIVE DATA ONLY",
+      "class": "live"
+    },
+    {
+      "label": "CLEAN OUTPUT",
+      "class": "macro"
+    },
+    {
+      "label": "SCORING ENGINE",
+      "class": "info"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "S&P proxy",
+      "value": "-0.03%",
+      "tone": "neg"
+    },
+    {
+      "label": "Nasdaq proxy",
+      "value": "-0.56%",
+      "tone": "neg"
+    },
+    {
+      "label": "Dow proxy",
+      "value": "+0.68%",
+      "tone": "pos"
+    },
+    {
+      "label": "Russell proxy",
+      "value": "+0.53%",
+      "tone": "pos"
+    },
+    {
+      "label": "VIX",
+      "value": "19.26",
+      "tone": "blue"
+    }
+  ],
+  "summary": [
+    "זהו דוח סגירה אוטומטי במבנה אחיד.",
+    "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score 0).",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy -0.03%, Nasdaq proxy -0.56%, Dow proxy +0.68%, Russell proxy +0.53%.",
+    "VIX עומד על 19.26.",
+    "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
+    "המניה הבולטת בפיד movers היא AGXI.",
+    "כותרת בולטת שנקלטה: Bitcoin vs. AI: Inside the high-stakes competition for capital"
+  ],
+  "movers": [
+    {
+      "asset": "AGXI",
+      "move": "334.9474%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "EZGO",
+      "move": "329.0323%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "PRENW",
+      "move": "-80.3571%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "AMOD",
+      "move": "-73.4198%",
+      "driver": "Alpha Vantage top movers feed"
+    }
+  ],
+  "sectors": [],
+  "macro": [],
+  "headlines": [
+    "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+    "COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites - Reuters",
+    "Malaysia's ex-PM Muhyiddin acquitted of sedition charge, lawyer says - Reuters",
+    "India's services activity hits five-month high but hiring stalls, PMI shows - Reuters",
+    "Japan says it will stay alert after China cites 'provocations' for air patrols - Reuters",
+    "Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters"
+  ],
+  "tomorrow_setup": [
+    "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
+    "להמשיך לנקות ניסוחים מעורבים של עברית ואנגלית.",
+    "להסתיר בלוקים ריקים במקום להציג placeholder מטעה."
+  ],
+  "pipeline_status": {
+    "data_freshness": "live fields only",
+    "generator": "scripts/generate_reports.py",
+    "environment": "github-actions",
+    "scoring_reasons": []
+  }
+}
