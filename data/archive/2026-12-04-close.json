@@ -1,0 +1,89 @@
+{
+  "schema_version": "4.0-clean",
+  "report_type": "close",
+  "report_date": "2026-12-04",
+  "generated_at": "2026-12-04 10:36 UTC",
+  "report_window": "Automated market brief",
+  "market_regime": "Balanced / neutral",
+  "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
+  "hero_title": "Closing market brief",
+  "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
+  "movers_title": "Live movers",
+  "badges": [
+    {
+      "label": "LIVE DATA ONLY",
+      "class": "live"
+    },
+    {
+      "label": "CLEAN OUTPUT",
+      "class": "macro"
+    },
+    {
+      "label": "SCORING ENGINE",
+      "class": "info"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "S&P proxy",
+      "value": "+0.04%",
+      "tone": "pos"
+    },
+    {
+      "label": "Nasdaq proxy",
+      "value": "+0.89%",
+      "tone": "pos"
+    },
+    {
+      "label": "Dow proxy",
+      "value": "-0.17%",
+      "tone": "neg"
+    },
+    {
+      "label": "Russell proxy",
+      "value": "-0.09%",
+      "tone": "neg"
+    },
+    {
+      "label": "VIX",
+      "value": "18.38",
+      "tone": "blue"
+    },
+    {
+      "label": "US10Y",
+      "value": "5.07%",
+      "tone": "blue"
+    }
+  ],
+  "summary": [
+    "זהו דוח סגירה אוטומטי במבנה אחיד.",
+    "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score 0).",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy +0.04%, Nasdaq proxy +0.89%, Dow proxy -0.17%, Russell proxy -0.09%.",
+    "VIX עומד על 18.38.",
+    "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
+    "כותרת בולטת שנקלטה: Treasury yields move lower as investors await jobs data"
+  ],
+  "movers": [],
+  "sectors": [],
+  "macro": [],
+  "headlines": [
+    "Treasury yields move lower as investors await jobs data",
+    "Oil extends decline as rising US supply offsets Middle East disruptions - Reuters",
+    "Gold drops over 2% as resilient dollar drags prices ahead of US payrolls - Reuters",
+    "Clock ticking, US senators see path to deal to avoid government shutdown - Reuters",
+    "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
+    "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators - Reuters"
+  ],
+  "tomorrow_setup": [
+    "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
+    "להמשיך לנקות ניסוחים מעורבים של עברית ואנגלית.",
+    "להסתיר בלוקים ריקים במקום להציג placeholder מטעה."
+  ],
+  "pipeline_status": {
+    "data_freshness": "live fields only",
+    "generator": "scripts/generate_reports.py",
+    "environment": "github-actions",
+    "scoring_reasons": []
+  }
+}
