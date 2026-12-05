@@ -1,8 +1,8 @@
 {
   "schema_version": "4.0-clean",
   "report_type": "open",
-  "report_date": "2026-12-04",
-  "generated_at": "2026-12-04 18:59 UTC",
+  "report_date": "2026-12-05",
+  "generated_at": "2026-12-05 02:51 UTC",
   "report_window": "Automated market brief",
   "market_regime": "Cautious risk-off",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
@@ -26,22 +26,22 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "-1.43%",
+      "value": "-1.50%",
       "tone": "neg"
     },
     {
       "label": "Nasdaq proxy",
-      "value": "-2.42%",
+      "value": "-2.64%",
       "tone": "neg"
     },
     {
       "label": "Dow proxy",
-      "value": "-0.59%",
+      "value": "-0.81%",
       "tone": "neg"
     },
     {
       "label": "Russell proxy",
-      "value": "-0.17%",
+      "value": "-0.33%",
       "tone": "neg"
     },
     {
@@ -51,29 +51,51 @@
     },
     {
       "label": "US10Y",
-      "value": "5.07%",
+      "value": "5.08%",
       "tone": "blue"
     }
   ],
   "summary": [
     "זהו דוח פתיחה אוטומטי במבנה אחיד.",
     "מצב השוק לפי מנוע הניקוד: Cautious risk-off (score -2).",
-    "סטטוס המסחר בארה\"ב כרגע: open.",
-    "תמונת המדדים כרגע: S&P proxy -1.43%, Nasdaq proxy -2.42%, Dow proxy -0.59%, Russell proxy -0.17%.",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy -1.50%, Nasdaq proxy -2.64%, Dow proxy -0.81%, Russell proxy -0.33%.",
     "VIX עומד על 18.46.",
-    "תמונת breadth מה-snapshot: gainers 20 מול losers 20.",
-    "כותרת בולטת שנקלטה: Government shutdown threat could derail holiday travel"
+    "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
+    "המניה הבולטת בפיד movers היא EVRL.",
+    "כותרת בולטת שנקלטה: US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters"
   ],
-  "movers": [],
+  "movers": [
+    {
+      "asset": "EVRL",
+      "move": "171.1237%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "EVRLW",
+      "move": "148.7562%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "RETO",
+      "move": "-96.0665%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "ZCMD",
+      "move": "-82.2692%",
+      "driver": "Alpha Vantage top movers feed"
+    }
+  ],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Government shutdown threat could derail holiday travel",
-    "Where Jim Cramer stands on Nvidia after another brutal week",
-    "How cryptography guards what matters most: Visualization",
-    "Vanguard developing target-date fund with private assets for 401(k) savers",
-    "Trump adviser-turned-critic John Bolton faces possible prison sentence in classified documents case - Reuters",
-    "India's SpiceJet to halt scheduled flights for six days amid cash crunch - Reuters"
+    "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
+    "Iranian president says Iran is ready for dialogue with US - Reuters",
+    "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
+    "Militants take hostages at Barrick mining project in Pakistan - Reuters",
+    "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+    "CFTC finalizes rules for reviewing prediction-market event contracts"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",

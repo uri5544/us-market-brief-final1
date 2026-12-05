@@ -1,0 +1,113 @@
+{
+  "schema_version": "4.0-clean",
+  "report_type": "close",
+  "report_date": "2026-12-05",
+  "generated_at": "2026-12-05 02:51 UTC",
+  "report_window": "Automated market brief",
+  "market_regime": "Cautious risk-off",
+  "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
+  "hero_title": "Closing market brief",
+  "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
+  "movers_title": "Live movers",
+  "badges": [
+    {
+      "label": "LIVE DATA ONLY",
+      "class": "live"
+    },
+    {
+      "label": "CLEAN OUTPUT",
+      "class": "macro"
+    },
+    {
+      "label": "SCORING ENGINE",
+      "class": "info"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "S&P proxy",
+      "value": "-1.50%",
+      "tone": "neg"
+    },
+    {
+      "label": "Nasdaq proxy",
+      "value": "-2.64%",
+      "tone": "neg"
+    },
+    {
+      "label": "Dow proxy",
+      "value": "-0.81%",
+      "tone": "neg"
+    },
+    {
+      "label": "Russell proxy",
+      "value": "-0.33%",
+      "tone": "neg"
+    },
+    {
+      "label": "VIX",
+      "value": "18.46",
+      "tone": "blue"
+    },
+    {
+      "label": "US10Y",
+      "value": "5.08%",
+      "tone": "blue"
+    }
+  ],
+  "summary": [
+    "זהו דוח סגירה אוטומטי במבנה אחיד.",
+    "מצב השוק לפי מנוע הניקוד: Cautious risk-off (score -2).",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy -1.50%, Nasdaq proxy -2.64%, Dow proxy -0.81%, Russell proxy -0.33%.",
+    "VIX עומד על 18.46.",
+    "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
+    "המניה הבולטת בפיד movers היא EVRL.",
+    "כותרת בולטת שנקלטה: US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters"
+  ],
+  "movers": [
+    {
+      "asset": "EVRL",
+      "move": "171.1237%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "EVRLW",
+      "move": "148.7562%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "RETO",
+      "move": "-96.0665%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "ZCMD",
+      "move": "-82.2692%",
+      "driver": "Alpha Vantage top movers feed"
+    }
+  ],
+  "sectors": [],
+  "macro": [],
+  "headlines": [
+    "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
+    "Iranian president says Iran is ready for dialogue with US - Reuters",
+    "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
+    "Militants take hostages at Barrick mining project in Pakistan - Reuters",
+    "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+    "CFTC finalizes rules for reviewing prediction-market event contracts"
+  ],
+  "tomorrow_setup": [
+    "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
+    "להמשיך לנקות ניסוחים מעורבים של עברית ואנגלית.",
+    "להסתיר בלוקים ריקים במקום להציג placeholder מטעה."
+  ],
+  "pipeline_status": {
+    "data_freshness": "live fields only",
+    "generator": "scripts/generate_reports.py",
+    "environment": "github-actions",
+    "scoring_reasons": [
+      "Index proxies negative"
+    ]
+  }
+}
