@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "date": "2026-12-07",
+      "mode": "open",
+      "label": "2026-12-07 Open",
+      "file": "2026-12-07-open.json"
+    },
+    {
+      "date": "2026-12-07",
+      "mode": "close",
+      "label": "2026-12-07 Close",
+      "file": "2026-12-07-close.json"
+    },
+    {
       "date": "2026-12-05",
       "mode": "open",
       "label": "2026-12-05 Open",
@@ -167,18 +179,6 @@
       "mode": "close",
       "label": "2026-11-20 Close",
       "file": "2026-11-20-close.json"
-    },
-    {
-      "date": "2026-11-19",
-      "mode": "open",
-      "label": "2026-11-19 Open",
-      "file": "2026-11-19-open.json"
-    },
-    {
-      "date": "2026-11-19",
-      "mode": "close",
-      "label": "2026-11-19 Close",
-      "file": "2026-11-19-close.json"
     }
   ]
 }
