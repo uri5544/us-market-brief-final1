@@ -2,9 +2,9 @@
   "schema_version": "4.0-clean",
   "report_type": "open",
   "report_date": "2026-12-08",
-  "generated_at": "2026-12-08 07:03 UTC",
+  "generated_at": "2026-12-08 21:55 UTC",
   "report_window": "Automated market brief",
-  "market_regime": "Cautious risk-off",
+  "market_regime": "Constructive risk-on",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
   "hero_title": "Opening market brief",
   "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
@@ -26,27 +26,27 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "-0.95%",
-      "tone": "neg"
+      "value": "+0.45%",
+      "tone": "pos"
     },
     {
       "label": "Nasdaq proxy",
-      "value": "-1.57%",
-      "tone": "neg"
+      "value": "+0.86%",
+      "tone": "pos"
     },
     {
       "label": "Dow proxy",
-      "value": "-0.62%",
-      "tone": "neg"
+      "value": "+0.61%",
+      "tone": "pos"
     },
     {
       "label": "Russell proxy",
-      "value": "-1.58%",
+      "value": "-0.35%",
       "tone": "neg"
     },
     {
       "label": "VIX",
-      "value": "21.67",
+      "value": "23.26",
       "tone": "blue"
     },
     {
@@ -57,23 +57,23 @@
   ],
   "summary": [
     "זהו דוח פתיחה אוטומטי במבנה אחיד.",
-    "מצב השוק לפי מנוע הניקוד: Cautious risk-off (score -2).",
+    "מצב השוק לפי מנוע הניקוד: Constructive risk-on (score 2).",
     "סטטוס המסחר בארה\"ב כרגע: closed.",
-    "תמונת המדדים כרגע: S&P proxy -0.95%, Nasdaq proxy -1.57%, Dow proxy -0.62%, Russell proxy -1.58%.",
-    "VIX עומד על 21.67.",
+    "תמונת המדדים כרגע: S&P proxy +0.45%, Nasdaq proxy +0.86%, Dow proxy +0.61%, Russell proxy -0.35%.",
+    "VIX עומד על 23.26.",
     "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "כותרת בולטת שנקלטה: Israel's Eisenkot seeks to expand support after announcing new government - Reuters"
+    "כותרת בולטת שנקלטה: Why we're raising our J&J price target — plus, Boeing's latest deliveries"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
-    "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' - Reuters",
-    "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
-    "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-    "China pledges to modernise factories as US trade truce nears expiry - Reuters",
-    "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters"
+    "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+    "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
+    "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
+    "We're buying more shares of this chipmaker ahead of a key catalyst",
+    "White House communications director Steven Cheung to step down",
+    "Syrians brave winter cold to celebrate two years since Assad's fall - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
@@ -85,7 +85,7 @@
     "generator": "scripts/generate_reports.py",
     "environment": "github-actions",
     "scoring_reasons": [
-      "Index proxies negative"
+      "Index proxies positive"
     ]
   }
 }
