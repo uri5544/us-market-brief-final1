@@ -1,8 +1,8 @@
 {
   "schema_version": "4.0-clean",
   "report_type": "close",
-  "report_date": "2026-12-08",
-  "generated_at": "2026-12-08 21:55 UTC",
+  "report_date": "2026-12-09",
+  "generated_at": "2026-12-09 05:34 UTC",
   "report_window": "Automated market brief",
   "market_regime": "Constructive risk-on",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
@@ -62,18 +62,18 @@
     "תמונת המדדים כרגע: S&P proxy +0.45%, Nasdaq proxy +0.86%, Dow proxy +0.61%, Russell proxy -0.35%.",
     "VIX עומד על 23.26.",
     "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "כותרת בולטת שנקלטה: Why we're raising our J&J price target — plus, Boeing's latest deliveries"
+    "כותרת בולטת שנקלטה: Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+    "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
+    "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
+    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
+    "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
     "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
-    "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
-    "We're buying more shares of this chipmaker ahead of a key catalyst",
-    "White House communications director Steven Cheung to step down",
-    "Syrians brave winter cold to celebrate two years since Assad's fall - Reuters"
+    "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
