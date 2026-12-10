@@ -2,7 +2,7 @@
   "schema_version": "4.0-clean",
   "report_type": "close",
   "report_date": "2026-12-10",
-  "generated_at": "2026-12-10 00:51 UTC",
+  "generated_at": "2026-12-10 09:25 UTC",
   "report_window": "Automated market brief",
   "market_regime": "Balanced / neutral",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
@@ -62,18 +62,18 @@
     "תמונת המדדים כרגע: S&P proxy +0.05%, Nasdaq proxy +0.61%, Dow proxy +0.02%, Russell proxy +0.72%.",
     "VIX עומד על 21.83.",
     "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "כותרת בולטת שנקלטה: US Congress backs more money for military, drops plan for closer Israel ties - Reuters"
+    "כותרת בולטת שנקלטה: The challenges awaiting Israel's Eisenkot if he ousts Netanyahu - Reuters"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "US Congress backs more money for military, drops plan for closer Israel ties - Reuters",
-    "US House votes to avert shutdown as Senate struggles to align on strategy - Reuters",
-    "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-    "How Lowe's plans to gain more market share in a slow housing market",
-    "Oil settles $1 lower on hefty US crude stock build - Reuters"
+    "The challenges awaiting Israel's Eisenkot if he ousts Netanyahu - Reuters",
+    "Israeli parliament to vote on new government, pushing Netanyahu from office - Reuters",
+    "Oil little changed as growth in supply caps prices - Reuters",
+    "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters",
+    "China flexes military muscle at Zhuhai air show as US rivalry intensifies - Reuters",
+    "US Congress backs more money for military, drops plan for closer Israel ties - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
