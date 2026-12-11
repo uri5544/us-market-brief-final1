@@ -2,7 +2,7 @@
   "schema_version": "4.0-clean",
   "report_type": "close",
   "report_date": "2026-12-11",
-  "generated_at": "2026-12-11 03:21 UTC",
+  "generated_at": "2026-12-11 10:51 UTC",
   "report_window": "Automated market brief",
   "market_regime": "Cautious risk-off",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
@@ -48,6 +48,11 @@
       "label": "VIX",
       "value": "20.73",
       "tone": "blue"
+    },
+    {
+      "label": "US10Y",
+      "value": "4.92%",
+      "tone": "blue"
     }
   ],
   "summary": [
@@ -57,18 +62,18 @@
     "תמונת המדדים כרגע: S&P proxy -2.93%, Nasdaq proxy -3.23%, Dow proxy -3.16%, Russell proxy -3.05%.",
     "VIX עומד על 20.73.",
     "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "כותרת בולטת שנקלטה: Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters"
+    "כותרת בולטת שנקלטה: Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters",
-    "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
-    "Texas grid operator disqualifies 18 data center projects after review - Reuters",
+    "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+    "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+    "The challenges awaiting Gadi Eisenkot, Israel's new leader - Reuters",
     "US House backs resolution seeking to end Iran war - Reuters",
-    "Stocks sell off with AI shares, bonds get safe-haven bid - Reuters",
-    "Don McLean, who sang folk-rock epic 'American Pie', dies at 81 - Reuters"
+    "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
+    "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
