@@ -1,0 +1,86 @@
+{
+  "schema_version": "4.0-clean",
+  "report_type": "close",
+  "report_date": "2026-12-11",
+  "generated_at": "2026-12-11 03:21 UTC",
+  "report_window": "Automated market brief",
+  "market_regime": "Cautious risk-off",
+  "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
+  "hero_title": "Closing market brief",
+  "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
+  "movers_title": "Live movers",
+  "badges": [
+    {
+      "label": "LIVE DATA ONLY",
+      "class": "live"
+    },
+    {
+      "label": "CLEAN OUTPUT",
+      "class": "macro"
+    },
+    {
+      "label": "SCORING ENGINE",
+      "class": "info"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "S&P proxy",
+      "value": "-2.93%",
+      "tone": "neg"
+    },
+    {
+      "label": "Nasdaq proxy",
+      "value": "-3.23%",
+      "tone": "neg"
+    },
+    {
+      "label": "Dow proxy",
+      "value": "-3.16%",
+      "tone": "neg"
+    },
+    {
+      "label": "Russell proxy",
+      "value": "-3.05%",
+      "tone": "neg"
+    },
+    {
+      "label": "VIX",
+      "value": "20.73",
+      "tone": "blue"
+    }
+  ],
+  "summary": [
+    "זהו דוח סגירה אוטומטי במבנה אחיד.",
+    "מצב השוק לפי מנוע הניקוד: Cautious risk-off (score -2).",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy -2.93%, Nasdaq proxy -3.23%, Dow proxy -3.16%, Russell proxy -3.05%.",
+    "VIX עומד על 20.73.",
+    "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
+    "כותרת בולטת שנקלטה: Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters"
+  ],
+  "movers": [],
+  "sectors": [],
+  "macro": [],
+  "headlines": [
+    "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters",
+    "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
+    "Texas grid operator disqualifies 18 data center projects after review - Reuters",
+    "US House backs resolution seeking to end Iran war - Reuters",
+    "Stocks sell off with AI shares, bonds get safe-haven bid - Reuters",
+    "Don McLean, who sang folk-rock epic 'American Pie', dies at 81 - Reuters"
+  ],
+  "tomorrow_setup": [
+    "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
+    "להמשיך לנקות ניסוחים מעורבים של עברית ואנגלית.",
+    "להסתיר בלוקים ריקים במקום להציג placeholder מטעה."
+  ],
+  "pipeline_status": {
+    "data_freshness": "live fields only",
+    "generator": "scripts/generate_reports.py",
+    "environment": "github-actions",
+    "scoring_reasons": [
+      "Index proxies negative"
+    ]
+  }
+}
