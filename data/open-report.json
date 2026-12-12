@@ -1,10 +1,10 @@
 {
   "schema_version": "4.0-clean",
   "report_type": "open",
-  "report_date": "2026-12-11",
-  "generated_at": "2026-12-11 10:51 UTC",
+  "report_date": "2026-12-12",
+  "generated_at": "2026-12-12 03:17 UTC",
   "report_window": "Automated market brief",
-  "market_regime": "Cautious risk-off",
+  "market_regime": "Balanced / neutral",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
   "hero_title": "Opening market brief",
   "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
@@ -26,54 +26,54 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "-2.93%",
-      "tone": "neg"
+      "value": "+0.25%",
+      "tone": "pos"
     },
     {
       "label": "Nasdaq proxy",
-      "value": "-3.23%",
-      "tone": "neg"
+      "value": "+1.26%",
+      "tone": "pos"
     },
     {
       "label": "Dow proxy",
-      "value": "-3.16%",
+      "value": "-0.28%",
       "tone": "neg"
     },
     {
       "label": "Russell proxy",
-      "value": "-3.05%",
+      "value": "-0.33%",
       "tone": "neg"
     },
     {
       "label": "VIX",
-      "value": "20.73",
+      "value": "26.23",
       "tone": "blue"
     },
     {
       "label": "US10Y",
-      "value": "4.92%",
+      "value": "4.93%",
       "tone": "blue"
     }
   ],
   "summary": [
     "זהו דוח פתיחה אוטומטי במבנה אחיד.",
-    "מצב השוק לפי מנוע הניקוד: Cautious risk-off (score -2).",
+    "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score -1).",
     "סטטוס המסחר בארה\"ב כרגע: closed.",
-    "תמונת המדדים כרגע: S&P proxy -2.93%, Nasdaq proxy -3.23%, Dow proxy -3.16%, Russell proxy -3.05%.",
-    "VIX עומד על 20.73.",
+    "תמונת המדדים כרגע: S&P proxy +0.25%, Nasdaq proxy +1.26%, Dow proxy -0.28%, Russell proxy -0.33%.",
+    "VIX עומד על 26.23.",
     "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "כותרת בולטת שנקלטה: Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks"
+    "כותרת בולטת שנקלטה: Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-    "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-    "The challenges awaiting Gadi Eisenkot, Israel's new leader - Reuters",
-    "US House backs resolution seeking to end Iran war - Reuters",
-    "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
-    "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe - Reuters"
+    "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
+    "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
+    "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
+    "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+    "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port - Reuters",
+    "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
@@ -85,7 +85,7 @@
     "generator": "scripts/generate_reports.py",
     "environment": "github-actions",
     "scoring_reasons": [
-      "Index proxies negative"
+      "VIX elevated"
     ]
   }
 }
