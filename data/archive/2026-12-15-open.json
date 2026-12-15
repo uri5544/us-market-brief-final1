@@ -2,9 +2,9 @@
   "schema_version": "4.0-clean",
   "report_type": "open",
   "report_date": "2026-12-15",
-  "generated_at": "2026-12-15 07:36 UTC",
+  "generated_at": "2026-12-15 15:21 UTC",
   "report_window": "Automated market brief",
-  "market_regime": "Cautious risk-off",
+  "market_regime": "Balanced / neutral",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
   "hero_title": "Opening market brief",
   "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
@@ -26,27 +26,27 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "-1.11%",
+      "value": "-0.15%",
       "tone": "neg"
     },
     {
       "label": "Nasdaq proxy",
-      "value": "-1.37%",
-      "tone": "neg"
+      "value": "+0.31%",
+      "tone": "pos"
     },
     {
       "label": "Dow proxy",
-      "value": "-1.00%",
+      "value": "-0.56%",
       "tone": "neg"
     },
     {
       "label": "Russell proxy",
-      "value": "-0.89%",
+      "value": "-0.54%",
       "tone": "neg"
     },
     {
       "label": "VIX",
-      "value": "23.25",
+      "value": "24.61",
       "tone": "blue"
     },
     {
@@ -57,23 +57,23 @@
   ],
   "summary": [
     "זהו דוח פתיחה אוטומטי במבנה אחיד.",
-    "מצב השוק לפי מנוע הניקוד: Cautious risk-off (score -2).",
-    "סטטוס המסחר בארה\"ב כרגע: closed.",
-    "תמונת המדדים כרגע: S&P proxy -1.11%, Nasdaq proxy -1.37%, Dow proxy -1.00%, Russell proxy -0.89%.",
-    "VIX עומד על 23.25.",
+    "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score -1).",
+    "סטטוס המסחר בארה\"ב כרגע: open.",
+    "תמונת המדדים כרגע: S&P proxy -0.15%, Nasdaq proxy +0.31%, Dow proxy -0.56%, Russell proxy -0.54%.",
+    "VIX עומד על 24.61.",
     "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "כותרת בולטת שנקלטה: Two Indian seafarers missing after attack on ship off Oman coast - Reuters"
+    "כותרת בולטת שנקלטה: OpenAI's Altman, Brockman try to shape DC's AI regulation push"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Two Indian seafarers missing after attack on ship off Oman coast - Reuters",
-    "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile - Reuters",
-    "Saudi Arabia expected to host G20 summit in 2030, sources say - Reuters",
-    "Morocco names first ambassador to Israel, Eisenkot hails move - Reuters",
-    "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated) - Reuters",
-    "Should you skip your employer's 401(k)? Here's what financial planners say"
+    "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+    "We're buying more of a newer position as the market enters oversold territory",
+    "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output - Reuters",
+    "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+    "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+    "Gold gains 1% as US yields ease ahead of inflation data - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
@@ -85,7 +85,7 @@
     "generator": "scripts/generate_reports.py",
     "environment": "github-actions",
     "scoring_reasons": [
-      "Index proxies negative"
+      "VIX elevated"
     ]
   }
 }
