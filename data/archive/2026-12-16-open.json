@@ -2,9 +2,9 @@
   "schema_version": "4.0-clean",
   "report_type": "open",
   "report_date": "2026-12-16",
-  "generated_at": "2026-12-16 09:28 UTC",
+  "generated_at": "2026-12-16 19:54 UTC",
   "report_window": "Automated market brief",
-  "market_regime": "Risk-off confirmation",
+  "market_regime": "Balanced / neutral",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
   "hero_title": "Opening market brief",
   "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
@@ -26,27 +26,27 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "-1.27%",
-      "tone": "neg"
+      "value": "+1.16%",
+      "tone": "pos"
     },
     {
       "label": "Nasdaq proxy",
-      "value": "-0.83%",
-      "tone": "neg"
+      "value": "+2.02%",
+      "tone": "pos"
     },
     {
       "label": "Dow proxy",
-      "value": "-1.60%",
-      "tone": "neg"
+      "value": "+0.53%",
+      "tone": "pos"
     },
     {
       "label": "Russell proxy",
-      "value": "-1.67%",
-      "tone": "neg"
+      "value": "+0.87%",
+      "tone": "pos"
     },
     {
       "label": "VIX",
-      "value": "24.61",
+      "value": "25.4",
       "tone": "blue"
     },
     {
@@ -57,23 +57,23 @@
   ],
   "summary": [
     "זהו דוח פתיחה אוטומטי במבנה אחיד.",
-    "מצב השוק לפי מנוע הניקוד: Risk-off confirmation (score -3).",
-    "סטטוס המסחר בארה\"ב כרגע: closed.",
-    "תמונת המדדים כרגע: S&P proxy -1.27%, Nasdaq proxy -0.83%, Dow proxy -1.60%, Russell proxy -1.67%.",
-    "VIX עומד על 24.61.",
+    "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score 1).",
+    "סטטוס המסחר בארה\"ב כרגע: open.",
+    "תמונת המדדים כרגע: S&P proxy +1.16%, Nasdaq proxy +2.02%, Dow proxy +0.53%, Russell proxy +0.87%.",
+    "VIX עומד על 25.4.",
     "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "כותרת בולטת שנקלטה: COMMENTARY: Trading Day: S&P 500 posts lowest close since April - Reuters"
+    "כותרת בולטת שנקלטה: Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "COMMENTARY: Trading Day: S&P 500 posts lowest close since April - Reuters",
-    "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack - Reuters",
-    "Japan's November oil import price in yen hits record as Iran war drags on - Reuters",
-    "Australia's Origin Energy probes second cybersecurity incident in a week - Reuters",
-    "World leaders chart own course, expose rifts with Trump at G20 - Reuters",
-    "Starbucks CEO says the coffee giant's turnaround is gaining steam"
+    "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+    "A massive trade just happened in Anthropic. Watch Options Action live",
+    "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - Reuters",
+    "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+    "US Supreme Court throws out ruling against Alabama Republicans in voting map fight - Reuters",
+    "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
@@ -85,7 +85,7 @@
     "generator": "scripts/generate_reports.py",
     "environment": "github-actions",
     "scoring_reasons": [
-      "Index proxies negative",
+      "Index proxies positive",
       "VIX elevated"
     ]
   }
