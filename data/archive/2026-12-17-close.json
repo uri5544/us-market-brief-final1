@@ -2,9 +2,9 @@
   "schema_version": "4.0-clean",
   "report_type": "close",
   "report_date": "2026-12-17",
-  "generated_at": "2026-12-17 01:45 UTC",
+  "generated_at": "2026-12-17 16:29 UTC",
   "report_window": "Automated market brief",
-  "market_regime": "Balanced / neutral",
+  "market_regime": "Constructive risk-on",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
   "hero_title": "Closing market brief",
   "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
@@ -26,49 +26,76 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "+1.10%",
+      "value": "+2.64%",
       "tone": "pos"
     },
     {
       "label": "Nasdaq proxy",
-      "value": "+1.98%",
+      "value": "+3.62%",
       "tone": "pos"
     },
     {
       "label": "Dow proxy",
-      "value": "+0.39%",
+      "value": "+1.79%",
       "tone": "pos"
     },
     {
       "label": "Russell proxy",
-      "value": "+0.77%",
+      "value": "+2.18%",
       "tone": "pos"
     },
     {
       "label": "VIX",
-      "value": "25.4",
+      "value": "23.77",
+      "tone": "blue"
+    },
+    {
+      "label": "US10Y",
+      "value": "4.84%",
       "tone": "blue"
     }
   ],
   "summary": [
     "זהו דוח סגירה אוטומטי במבנה אחיד.",
-    "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score 1).",
-    "סטטוס המסחר בארה\"ב כרגע: closed.",
-    "תמונת המדדים כרגע: S&P proxy +1.10%, Nasdaq proxy +1.98%, Dow proxy +0.39%, Russell proxy +0.77%.",
-    "VIX עומד על 25.4.",
-    "תמונת breadth מה-snapshot: gainers 20 מול losers 20.",
-    "כותרת בולטת שנקלטה: Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters"
+    "מצב השוק לפי מנוע הניקוד: Constructive risk-on (score 2).",
+    "סטטוס המסחר בארה\"ב כרגע: open.",
+    "תמונת המדדים כרגע: S&P proxy +2.64%, Nasdaq proxy +3.62%, Dow proxy +1.79%, Russell proxy +2.18%.",
+    "VIX עומד על 23.77.",
+    "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
+    "המניה הבולטת בפיד movers היא NTH+.",
+    "כותרת בולטת שנקלטה: Congress passes bill banning Chinese vehicles in U.S., sends to Trump"
   ],
-  "movers": [],
+  "movers": [
+    {
+      "asset": "NTH+",
+      "move": "92.8571%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "OGGWZ",
+      "move": "81.5534%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "MEGL",
+      "move": "-98.9861%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "DPU",
+      "move": "-97.9947%",
+      "driver": "Alpha Vantage top movers feed"
+    }
+  ],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-    "Senate passes bill banning Chinese automakers in U.S.",
-    "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-    "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-    "Lawmakers' year-end dilemma: How to pass 'must-pass' US defense bill - Reuters",
-    "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff - Reuters"
+    "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+    "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+    "We're adding to our position in a consumer stock that's out of favor",
+    "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+    "Iran hits at least eight oil tankers in a day, sources say - Reuters",
+    "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
@@ -80,8 +107,7 @@
     "generator": "scripts/generate_reports.py",
     "environment": "github-actions",
     "scoring_reasons": [
-      "Index proxies positive",
-      "VIX elevated"
+      "Index proxies positive"
     ]
   }
 }
