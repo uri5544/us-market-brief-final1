@@ -1,8 +1,8 @@
 {
   "schema_version": "4.0-clean",
   "report_type": "open",
-  "report_date": "2026-12-16",
-  "generated_at": "2026-12-16 19:54 UTC",
+  "report_date": "2026-12-17",
+  "generated_at": "2026-12-17 01:45 UTC",
   "report_window": "Automated market brief",
   "market_regime": "Balanced / neutral",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
@@ -26,22 +26,22 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "+1.16%",
+      "value": "+1.10%",
       "tone": "pos"
     },
     {
       "label": "Nasdaq proxy",
-      "value": "+2.02%",
+      "value": "+1.98%",
       "tone": "pos"
     },
     {
       "label": "Dow proxy",
-      "value": "+0.53%",
+      "value": "+0.39%",
       "tone": "pos"
     },
     {
       "label": "Russell proxy",
-      "value": "+0.87%",
+      "value": "+0.77%",
       "tone": "pos"
     },
     {
@@ -51,29 +51,29 @@
     },
     {
       "label": "US10Y",
-      "value": "4.86%",
+      "value": "4.84%",
       "tone": "blue"
     }
   ],
   "summary": [
     "זהו דוח פתיחה אוטומטי במבנה אחיד.",
     "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score 1).",
-    "סטטוס המסחר בארה\"ב כרגע: open.",
-    "תמונת המדדים כרגע: S&P proxy +1.16%, Nasdaq proxy +2.02%, Dow proxy +0.53%, Russell proxy +0.87%.",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy +1.10%, Nasdaq proxy +1.98%, Dow proxy +0.39%, Russell proxy +0.77%.",
     "VIX עומד על 25.4.",
     "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "כותרת בולטת שנקלטה: Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom"
+    "כותרת בולטת שנקלטה: Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
-    "A massive trade just happened in Anthropic. Watch Options Action live",
-    "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - Reuters",
-    "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-    "US Supreme Court throws out ruling against Alabama Republicans in voting map fight - Reuters",
-    "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist"
+    "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+    "Senate passes bill banning Chinese automakers in U.S.",
+    "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+    "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+    "Lawmakers' year-end dilemma: How to pass 'must-pass' US defense bill - Reuters",
+    "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
