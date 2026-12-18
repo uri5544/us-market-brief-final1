@@ -1,0 +1,91 @@
+{
+  "schema_version": "4.0-clean",
+  "report_type": "open",
+  "report_date": "2026-12-18",
+  "generated_at": "2026-12-18 00:25 UTC",
+  "report_window": "Automated market brief",
+  "market_regime": "Constructive risk-on",
+  "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
+  "hero_title": "Opening market brief",
+  "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
+  "movers_title": "Live movers",
+  "badges": [
+    {
+      "label": "LIVE DATA ONLY",
+      "class": "live"
+    },
+    {
+      "label": "CLEAN OUTPUT",
+      "class": "macro"
+    },
+    {
+      "label": "SCORING ENGINE",
+      "class": "info"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "S&P proxy",
+      "value": "+3.30%",
+      "tone": "pos"
+    },
+    {
+      "label": "Nasdaq proxy",
+      "value": "+4.45%",
+      "tone": "pos"
+    },
+    {
+      "label": "Dow proxy",
+      "value": "+2.25%",
+      "tone": "pos"
+    },
+    {
+      "label": "Russell proxy",
+      "value": "+2.47%",
+      "tone": "pos"
+    },
+    {
+      "label": "VIX",
+      "value": "23.77",
+      "tone": "blue"
+    },
+    {
+      "label": "US10Y",
+      "value": "4.9%",
+      "tone": "blue"
+    }
+  ],
+  "summary": [
+    "זהו דוח פתיחה אוטומטי במבנה אחיד.",
+    "מצב השוק לפי מנוע הניקוד: Constructive risk-on (score 2).",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy +3.30%, Nasdaq proxy +4.45%, Dow proxy +2.25%, Russell proxy +2.47%.",
+    "VIX עומד על 23.77.",
+    "תמונת breadth מה-snapshot: gainers 20 מול losers 20.",
+    "כותרת בולטת שנקלטה: Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared"
+  ],
+  "movers": [],
+  "sectors": [],
+  "macro": [],
+  "headlines": [
+    "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+    "Micron beats on earnings as revenue more than quadruples",
+    "Reuters | Breaking International News & Views - Reuters",
+    "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
+    "Iran says no serious negotiation process with US underway - Reuters",
+    "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters"
+  ],
+  "tomorrow_setup": [
+    "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
+    "להמשיך לנקות ניסוחים מעורבים של עברית ואנגלית.",
+    "להסתיר בלוקים ריקים במקום להציג placeholder מטעה."
+  ],
+  "pipeline_status": {
+    "data_freshness": "live fields only",
+    "generator": "scripts/generate_reports.py",
+    "environment": "github-actions",
+    "scoring_reasons": [
+      "Index proxies positive"
+    ]
+  }
+}

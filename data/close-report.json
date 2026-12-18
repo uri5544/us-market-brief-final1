@@ -1,8 +1,8 @@
 {
   "schema_version": "4.0-clean",
   "report_type": "close",
-  "report_date": "2026-12-17",
-  "generated_at": "2026-12-17 16:29 UTC",
+  "report_date": "2026-12-18",
+  "generated_at": "2026-12-18 00:25 UTC",
   "report_window": "Automated market brief",
   "market_regime": "Constructive risk-on",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
@@ -26,22 +26,22 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "+2.64%",
+      "value": "+3.30%",
       "tone": "pos"
     },
     {
       "label": "Nasdaq proxy",
-      "value": "+3.62%",
+      "value": "+4.45%",
       "tone": "pos"
     },
     {
       "label": "Dow proxy",
-      "value": "+1.79%",
+      "value": "+2.25%",
       "tone": "pos"
     },
     {
       "label": "Russell proxy",
-      "value": "+2.18%",
+      "value": "+2.47%",
       "tone": "pos"
     },
     {
@@ -51,51 +51,29 @@
     },
     {
       "label": "US10Y",
-      "value": "4.84%",
+      "value": "4.9%",
       "tone": "blue"
     }
   ],
   "summary": [
     "זהו דוח סגירה אוטומטי במבנה אחיד.",
     "מצב השוק לפי מנוע הניקוד: Constructive risk-on (score 2).",
-    "סטטוס המסחר בארה\"ב כרגע: open.",
-    "תמונת המדדים כרגע: S&P proxy +2.64%, Nasdaq proxy +3.62%, Dow proxy +1.79%, Russell proxy +2.18%.",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy +3.30%, Nasdaq proxy +4.45%, Dow proxy +2.25%, Russell proxy +2.47%.",
     "VIX עומד על 23.77.",
-    "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "המניה הבולטת בפיד movers היא NTH+.",
-    "כותרת בולטת שנקלטה: Congress passes bill banning Chinese vehicles in U.S., sends to Trump"
+    "תמונת breadth מה-snapshot: gainers 20 מול losers 20.",
+    "כותרת בולטת שנקלטה: Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared"
   ],
-  "movers": [
-    {
-      "asset": "NTH+",
-      "move": "92.8571%",
-      "driver": "Alpha Vantage top movers feed"
-    },
-    {
-      "asset": "OGGWZ",
-      "move": "81.5534%",
-      "driver": "Alpha Vantage top movers feed"
-    },
-    {
-      "asset": "MEGL",
-      "move": "-98.9861%",
-      "driver": "Alpha Vantage top movers feed"
-    },
-    {
-      "asset": "DPU",
-      "move": "-97.9947%",
-      "driver": "Alpha Vantage top movers feed"
-    }
-  ],
+  "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-    "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-    "We're adding to our position in a consumer stock that's out of favor",
-    "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-    "Iran hits at least eight oil tankers in a day, sources say - Reuters",
-    "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains"
+    "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+    "Micron beats on earnings as revenue more than quadruples",
+    "Reuters | Breaking International News & Views - Reuters",
+    "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
+    "Iran says no serious negotiation process with US underway - Reuters",
+    "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
