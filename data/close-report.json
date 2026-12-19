@@ -1,8 +1,8 @@
 {
   "schema_version": "4.0-clean",
   "report_type": "close",
-  "report_date": "2026-12-18",
-  "generated_at": "2026-12-18 16:12 UTC",
+  "report_date": "2026-12-19",
+  "generated_at": "2026-12-19 00:21 UTC",
   "report_window": "Automated market brief",
   "market_regime": "Constructive risk-on",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
@@ -26,54 +26,49 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "+0.94%",
+      "value": "+1.15%",
       "tone": "pos"
     },
     {
       "label": "Nasdaq proxy",
-      "value": "+0.97%",
+      "value": "+1.57%",
       "tone": "pos"
     },
     {
       "label": "Dow proxy",
-      "value": "+1.22%",
+      "value": "+1.04%",
       "tone": "pos"
     },
     {
       "label": "Russell proxy",
-      "value": "+0.86%",
+      "value": "+0.71%",
       "tone": "pos"
     },
     {
       "label": "VIX",
       "value": "20.38",
       "tone": "blue"
-    },
-    {
-      "label": "US10Y",
-      "value": "4.9%",
-      "tone": "blue"
     }
   ],
   "summary": [
     "זהו דוח סגירה אוטומטי במבנה אחיד.",
     "מצב השוק לפי מנוע הניקוד: Constructive risk-on (score 2).",
-    "סטטוס המסחר בארה\"ב כרגע: open.",
-    "תמונת המדדים כרגע: S&P proxy +0.94%, Nasdaq proxy +0.97%, Dow proxy +1.22%, Russell proxy +0.86%.",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy +1.15%, Nasdaq proxy +1.57%, Dow proxy +1.04%, Russell proxy +0.71%.",
     "VIX עומד על 20.38.",
     "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "כותרת בולטת שנקלטה: In Lebanon, Hezbollah unrest casts shadow over festive season - Reuters"
+    "כותרת בולטת שנקלטה: Jim Cramer’s guide to investing: two lessons every investor should learn"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "In Lebanon, Hezbollah unrest casts shadow over festive season - Reuters",
-    "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "Iraqi leader visits militia stronghold after ordering fighters to disarm - Reuters",
-    "CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting",
-    "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-    "Inside Wealth: Family offices butt heads as they try to boost headcount"
+    "Jim Cramer’s guide to investing: two lessons every investor should learn",
+    "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+    "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
+    "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+    "Bank stocks show signs off life after a bruising sell-off. What happened — and what's next",
+    "Iran's economy is under siege, but resisting collapse - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
