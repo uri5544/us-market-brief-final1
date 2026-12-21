@@ -1,10 +1,10 @@
 {
   "schema_version": "4.0-clean",
   "report_type": "close",
-  "report_date": "2026-12-19",
-  "generated_at": "2026-12-19 00:21 UTC",
+  "report_date": "2026-12-21",
+  "generated_at": "2026-12-21 19:47 UTC",
   "report_window": "Automated market brief",
-  "market_regime": "Constructive risk-on",
+  "market_regime": "Balanced / neutral",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
   "hero_title": "Closing market brief",
   "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
@@ -26,49 +26,54 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "+1.15%",
+      "value": "+0.43%",
       "tone": "pos"
     },
     {
       "label": "Nasdaq proxy",
-      "value": "+1.57%",
-      "tone": "pos"
+      "value": "-0.29%",
+      "tone": "neg"
     },
     {
       "label": "Dow proxy",
-      "value": "+1.04%",
+      "value": "+0.36%",
       "tone": "pos"
     },
     {
       "label": "Russell proxy",
-      "value": "+0.71%",
+      "value": "+0.39%",
       "tone": "pos"
     },
     {
       "label": "VIX",
-      "value": "20.38",
+      "value": "17.39",
+      "tone": "blue"
+    },
+    {
+      "label": "US10Y",
+      "value": "4.99%",
       "tone": "blue"
     }
   ],
   "summary": [
     "זהו דוח סגירה אוטומטי במבנה אחיד.",
-    "מצב השוק לפי מנוע הניקוד: Constructive risk-on (score 2).",
-    "סטטוס המסחר בארה\"ב כרגע: closed.",
-    "תמונת המדדים כרגע: S&P proxy +1.15%, Nasdaq proxy +1.57%, Dow proxy +1.04%, Russell proxy +0.71%.",
-    "VIX עומד על 20.38.",
-    "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "כותרת בולטת שנקלטה: Jim Cramer’s guide to investing: two lessons every investor should learn"
+    "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score 1).",
+    "סטטוס המסחר בארה\"ב כרגע: open.",
+    "תמונת המדדים כרגע: S&P proxy +0.43%, Nasdaq proxy -0.29%, Dow proxy +0.36%, Russell proxy +0.39%.",
+    "VIX עומד על 17.39.",
+    "תמונת breadth מה-snapshot: gainers 20 מול losers 20.",
+    "כותרת בולטת שנקלטה: US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Jim Cramer’s guide to investing: two lessons every investor should learn",
-    "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-    "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
-    "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-    "Bank stocks show signs off life after a bruising sell-off. What happened — and what's next",
-    "Iran's economy is under siege, but resisting collapse - Reuters"
+    "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
+    "Investors sue Australian data centre developer NextDC over 42% share price crash - Reuters",
+    "Another record wave of borrowing could shake global markets in 2027 - Reuters",
+    "Jim Cramer's list of stocks to buy — and names to trim — right now",
+    "We're buying more shares of our other 2 financial stocks",
+    "Here's why Jim Cramer sees a buying opportunity as Micron shares slide"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
@@ -80,7 +85,7 @@
     "generator": "scripts/generate_reports.py",
     "environment": "github-actions",
     "scoring_reasons": [
-      "Index proxies positive"
+      "VIX relatively calm"
     ]
   }
 }
