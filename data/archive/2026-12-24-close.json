@@ -1,0 +1,92 @@
+{
+  "schema_version": "4.0-clean",
+  "report_type": "close",
+  "report_date": "2026-12-24",
+  "generated_at": "2026-12-24 01:21 UTC",
+  "report_window": "Automated market brief",
+  "market_regime": "Risk-on confirmation",
+  "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
+  "hero_title": "Closing market brief",
+  "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
+  "movers_title": "Live movers",
+  "badges": [
+    {
+      "label": "LIVE DATA ONLY",
+      "class": "live"
+    },
+    {
+      "label": "CLEAN OUTPUT",
+      "class": "macro"
+    },
+    {
+      "label": "SCORING ENGINE",
+      "class": "info"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "S&P proxy",
+      "value": "+0.79%",
+      "tone": "pos"
+    },
+    {
+      "label": "Nasdaq proxy",
+      "value": "+1.21%",
+      "tone": "pos"
+    },
+    {
+      "label": "Dow proxy",
+      "value": "+0.61%",
+      "tone": "pos"
+    },
+    {
+      "label": "Russell proxy",
+      "value": "+0.45%",
+      "tone": "pos"
+    },
+    {
+      "label": "VIX",
+      "value": "17.35",
+      "tone": "blue"
+    },
+    {
+      "label": "US10Y",
+      "value": "5.02%",
+      "tone": "blue"
+    }
+  ],
+  "summary": [
+    "זהו דוח סגירה אוטומטי במבנה אחיד.",
+    "מצב השוק לפי מנוע הניקוד: Risk-on confirmation (score 3).",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy +0.79%, Nasdaq proxy +1.21%, Dow proxy +0.61%, Russell proxy +0.45%.",
+    "VIX עומד על 17.35.",
+    "תמונת breadth מה-snapshot: gainers 20 מול losers 20.",
+    "כותרת בולטת שנקלטה: Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters"
+  ],
+  "movers": [],
+  "sectors": [],
+  "macro": [],
+  "headlines": [
+    "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
+    "Wall Street gains, oil dips after US inflation report - Reuters",
+    "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+    "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
+    "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+    "Palo Alto makes another acquisition to bolster its AI-era security toolkit"
+  ],
+  "tomorrow_setup": [
+    "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
+    "להמשיך לנקות ניסוחים מעורבים של עברית ואנגלית.",
+    "להסתיר בלוקים ריקים במקום להציג placeholder מטעה."
+  ],
+  "pipeline_status": {
+    "data_freshness": "live fields only",
+    "generator": "scripts/generate_reports.py",
+    "environment": "github-actions",
+    "scoring_reasons": [
+      "Index proxies positive",
+      "VIX relatively calm"
+    ]
+  }
+}

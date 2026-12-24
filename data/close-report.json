@@ -1,10 +1,10 @@
 {
   "schema_version": "4.0-clean",
   "report_type": "close",
-  "report_date": "2026-12-23",
-  "generated_at": "2026-12-23 17:12 UTC",
+  "report_date": "2026-12-24",
+  "generated_at": "2026-12-24 01:21 UTC",
   "report_window": "Automated market brief",
-  "market_regime": "Balanced / neutral",
+  "market_regime": "Risk-on confirmation",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
   "hero_title": "Closing market brief",
   "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
@@ -26,23 +26,23 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "+0.24%",
+      "value": "+0.79%",
       "tone": "pos"
     },
     {
       "label": "Nasdaq proxy",
-      "value": "+0.52%",
+      "value": "+1.21%",
       "tone": "pos"
     },
     {
       "label": "Dow proxy",
-      "value": "+0.20%",
+      "value": "+0.61%",
       "tone": "pos"
     },
     {
       "label": "Russell proxy",
-      "value": "-0.12%",
-      "tone": "neg"
+      "value": "+0.45%",
+      "tone": "pos"
     },
     {
       "label": "VIX",
@@ -57,45 +57,23 @@
   ],
   "summary": [
     "זהו דוח סגירה אוטומטי במבנה אחיד.",
-    "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score 1).",
-    "סטטוס המסחר בארה\"ב כרגע: open.",
-    "תמונת המדדים כרגע: S&P proxy +0.24%, Nasdaq proxy +0.52%, Dow proxy +0.20%, Russell proxy -0.12%.",
+    "מצב השוק לפי מנוע הניקוד: Risk-on confirmation (score 3).",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy +0.79%, Nasdaq proxy +1.21%, Dow proxy +0.61%, Russell proxy +0.45%.",
     "VIX עומד על 17.35.",
-    "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "המניה הבולטת בפיד movers היא CDTTW.",
-    "כותרת בולטת שנקלטה: Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks"
+    "תמונת breadth מה-snapshot: gainers 20 מול losers 20.",
+    "כותרת בולטת שנקלטה: Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters"
   ],
-  "movers": [
-    {
-      "asset": "CDTTW",
-      "move": "108.5714%",
-      "driver": "Alpha Vantage top movers feed"
-    },
-    {
-      "asset": "BNCWZ",
-      "move": "96.0396%",
-      "driver": "Alpha Vantage top movers feed"
-    },
-    {
-      "asset": "IRE",
-      "move": "-96.6667%",
-      "driver": "Alpha Vantage top movers feed"
-    },
-    {
-      "asset": "FLD",
-      "move": "-96.0%",
-      "driver": "Alpha Vantage top movers feed"
-    }
-  ],
+  "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
     "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
-    "2027: The year of unfinished wars? - Reuters",
-    "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-    "Oil prices fall after Trump rules out immediate military action against Iran - Reuters",
-    "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way"
+    "Wall Street gains, oil dips after US inflation report - Reuters",
+    "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+    "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
+    "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+    "Palo Alto makes another acquisition to bolster its AI-era security toolkit"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
@@ -107,6 +85,7 @@
     "generator": "scripts/generate_reports.py",
     "environment": "github-actions",
     "scoring_reasons": [
+      "Index proxies positive",
       "VIX relatively calm"
     ]
   }
