@@ -1,8 +1,8 @@
 {
   "schema_version": "4.0-clean",
   "report_type": "open",
-  "report_date": "2026-12-29",
-  "generated_at": "2026-12-29 17:56 UTC",
+  "report_date": "2026-12-30",
+  "generated_at": "2026-12-30 01:50 UTC",
   "report_window": "Automated market brief",
   "market_regime": "Balanced / neutral",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
@@ -26,22 +26,22 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "-0.32%",
-      "tone": "neg"
-    },
-    {
-      "label": "Nasdaq proxy",
       "value": "-0.31%",
       "tone": "neg"
     },
     {
+      "label": "Nasdaq proxy",
+      "value": "-0.58%",
+      "tone": "neg"
+    },
+    {
       "label": "Dow proxy",
-      "value": "-0.11%",
+      "value": "-0.06%",
       "tone": "neg"
     },
     {
       "label": "Russell proxy",
-      "value": "-0.29%",
+      "value": "-0.24%",
       "tone": "neg"
     },
     {
@@ -58,22 +58,44 @@
   "summary": [
     "זהו דוח פתיחה אוטומטי במבנה אחיד.",
     "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score 1).",
-    "סטטוס המסחר בארה\"ב כרגע: open.",
-    "תמונת המדדים כרגע: S&P proxy -0.32%, Nasdaq proxy -0.31%, Dow proxy -0.11%, Russell proxy -0.29%.",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy -0.31%, Nasdaq proxy -0.58%, Dow proxy -0.06%, Russell proxy -0.24%.",
     "VIX עומד על 15.43.",
-    "תמונת breadth מה-snapshot: gainers 20 מול losers 20.",
-    "כותרת בולטת שנקלטה: If you trade on prediction markets, avoid these 4 types of wagers, experts say"
+    "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
+    "המניה הבולטת בפיד movers היא MTEKW.",
+    "כותרת בולטת שנקלטה: FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters"
   ],
-  "movers": [],
+  "movers": [
+    {
+      "asset": "MTEKW",
+      "move": "650.0%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "SEED",
+      "move": "174.0434%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "SATLW",
+      "move": "-72.5%",
+      "driver": "Alpha Vantage top movers feed"
+    },
+    {
+      "asset": "GGROW",
+      "move": "-65.7895%",
+      "driver": "Alpha Vantage top movers feed"
+    }
+  ],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
-    "Amazon shares are doing something unusual",
-    "German police suspect deliberate blast after deadly building collapse - Reuters",
-    "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says - Reuters",
-    "Google says attacker stole code of two Gemini AI models in data breach - Reuters",
-    "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters"
+    "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
+    "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
+    "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
+    "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport - Reuters",
+    "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
+    "Two Arizona Air National Guard fighter jets collide on Tucson tarmac - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
