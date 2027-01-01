@@ -1,0 +1,92 @@
+{
+  "schema_version": "4.0-clean",
+  "report_type": "open",
+  "report_date": "2027-01-01",
+  "generated_at": "2027-01-01 01:51 UTC",
+  "report_window": "Automated market brief",
+  "market_regime": "Balanced / neutral",
+  "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
+  "hero_title": "Opening market brief",
+  "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
+  "movers_title": "Live movers",
+  "badges": [
+    {
+      "label": "LIVE DATA ONLY",
+      "class": "live"
+    },
+    {
+      "label": "CLEAN OUTPUT",
+      "class": "macro"
+    },
+    {
+      "label": "SCORING ENGINE",
+      "class": "info"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "S&P proxy",
+      "value": "-0.85%",
+      "tone": "neg"
+    },
+    {
+      "label": "Nasdaq proxy",
+      "value": "-1.06%",
+      "tone": "neg"
+    },
+    {
+      "label": "Dow proxy",
+      "value": "-0.91%",
+      "tone": "neg"
+    },
+    {
+      "label": "Russell proxy",
+      "value": "-0.96%",
+      "tone": "neg"
+    },
+    {
+      "label": "VIX",
+      "value": "16.82",
+      "tone": "blue"
+    },
+    {
+      "label": "US10Y",
+      "value": "5.06%",
+      "tone": "blue"
+    }
+  ],
+  "summary": [
+    "זהו דוח פתיחה אוטומטי במבנה אחיד.",
+    "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score -1).",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy -0.85%, Nasdaq proxy -1.06%, Dow proxy -0.91%, Russell proxy -0.96%.",
+    "VIX עומד על 16.82.",
+    "תמונת breadth מה-snapshot: gainers 20 מול losers 20.",
+    "כותרת בולטת שנקלטה: World welcomes 2027 with fireworks and hopes for peace - Reuters"
+  ],
+  "movers": [],
+  "sectors": [],
+  "macro": [],
+  "headlines": [
+    "World welcomes 2027 with fireworks and hopes for peace - Reuters",
+    "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+    "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+    "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports - Reuters",
+    "US stocks stumble to end 2026, down for fourth straight day - Reuters",
+    "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
+  ],
+  "tomorrow_setup": [
+    "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
+    "להמשיך לנקות ניסוחים מעורבים של עברית ואנגלית.",
+    "להסתיר בלוקים ריקים במקום להציג placeholder מטעה."
+  ],
+  "pipeline_status": {
+    "data_freshness": "live fields only",
+    "generator": "scripts/generate_reports.py",
+    "environment": "github-actions",
+    "scoring_reasons": [
+      "Index proxies negative",
+      "VIX relatively calm"
+    ]
+  }
+}
