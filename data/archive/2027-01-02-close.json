@@ -1,0 +1,92 @@
+{
+  "schema_version": "4.0-clean",
+  "report_type": "close",
+  "report_date": "2027-01-02",
+  "generated_at": "2027-01-02 01:55 UTC",
+  "report_window": "Automated market brief",
+  "market_regime": "Balanced / neutral",
+  "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
+  "hero_title": "Closing market brief",
+  "hero_text": "הדוח מציג רק נתונים שנטענו בפועל, בלי placeholderים כמו pending או API connection.",
+  "movers_title": "Live movers",
+  "badges": [
+    {
+      "label": "LIVE DATA ONLY",
+      "class": "live"
+    },
+    {
+      "label": "CLEAN OUTPUT",
+      "class": "macro"
+    },
+    {
+      "label": "SCORING ENGINE",
+      "class": "info"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "S&P proxy",
+      "value": "-0.85%",
+      "tone": "neg"
+    },
+    {
+      "label": "Nasdaq proxy",
+      "value": "-1.06%",
+      "tone": "neg"
+    },
+    {
+      "label": "Dow proxy",
+      "value": "-0.91%",
+      "tone": "neg"
+    },
+    {
+      "label": "Russell proxy",
+      "value": "-0.96%",
+      "tone": "neg"
+    },
+    {
+      "label": "VIX",
+      "value": "16.82",
+      "tone": "blue"
+    },
+    {
+      "label": "US10Y",
+      "value": "5.06%",
+      "tone": "blue"
+    }
+  ],
+  "summary": [
+    "זהו דוח סגירה אוטומטי במבנה אחיד.",
+    "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score -1).",
+    "סטטוס המסחר בארה\"ב כרגע: closed.",
+    "תמונת המדדים כרגע: S&P proxy -0.85%, Nasdaq proxy -1.06%, Dow proxy -0.91%, Russell proxy -0.96%.",
+    "VIX עומד על 16.82.",
+    "תמונת breadth מה-snapshot: gainers 20 מול losers 20.",
+    "כותרת בולטת שנקלטה: US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters"
+  ],
+  "movers": [],
+  "sectors": [],
+  "macro": [],
+  "headlines": [
+    "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
+    "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
+    "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
+    "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
+    "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
+    "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters"
+  ],
+  "tomorrow_setup": [
+    "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
+    "להמשיך לנקות ניסוחים מעורבים של עברית ואנגלית.",
+    "להסתיר בלוקים ריקים במקום להציג placeholder מטעה."
+  ],
+  "pipeline_status": {
+    "data_freshness": "live fields only",
+    "generator": "scripts/generate_reports.py",
+    "environment": "github-actions",
+    "scoring_reasons": [
+      "Index proxies negative",
+      "VIX relatively calm"
+    ]
+  }
+}

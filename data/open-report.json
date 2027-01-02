@@ -1,8 +1,8 @@
 {
   "schema_version": "4.0-clean",
   "report_type": "open",
-  "report_date": "2027-01-01",
-  "generated_at": "2027-01-01 18:08 UTC",
+  "report_date": "2027-01-02",
+  "generated_at": "2027-01-02 01:55 UTC",
   "report_window": "Automated market brief",
   "market_regime": "Balanced / neutral",
   "sub_title": "סקירת שוק אמריקאי אוטומטית עם ניקוי placeholderים וטעינת נתונים זמינים בלבד",
@@ -26,7 +26,7 @@
   "metrics": [
     {
       "label": "S&P proxy",
-      "value": "-0.84%",
+      "value": "-0.85%",
       "tone": "neg"
     },
     {
@@ -36,12 +36,12 @@
     },
     {
       "label": "Dow proxy",
-      "value": "-0.90%",
+      "value": "-0.91%",
       "tone": "neg"
     },
     {
       "label": "Russell proxy",
-      "value": "-0.94%",
+      "value": "-0.96%",
       "tone": "neg"
     },
     {
@@ -59,21 +59,21 @@
     "זהו דוח פתיחה אוטומטי במבנה אחיד.",
     "מצב השוק לפי מנוע הניקוד: Balanced / neutral (score -1).",
     "סטטוס המסחר בארה\"ב כרגע: closed.",
-    "תמונת המדדים כרגע: S&P proxy -0.84%, Nasdaq proxy -1.06%, Dow proxy -0.90%, Russell proxy -0.94%.",
+    "תמונת המדדים כרגע: S&P proxy -0.85%, Nasdaq proxy -1.06%, Dow proxy -0.91%, Russell proxy -0.96%.",
     "VIX עומד על 16.82.",
-    "תמונת breadth מה-snapshot: gainers 0 מול losers 0.",
-    "כותרת בולטת שנקלטה: Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters"
+    "תמונת breadth מה-snapshot: gainers 20 מול losers 20.",
+    "כותרת בולטת שנקלטה: US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters"
   ],
   "movers": [],
   "sectors": [],
   "macro": [],
   "headlines": [
-    "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
-    "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
-    "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
-    "Lebanon says 24 security personnel were wounded in New Year's Eve protests - Reuters",
-    "Sales of Chinese cars in Norway rise in 2026, despite some security concerns - Reuters",
-    "India cuts windfall tax on diesel exports to zero - Reuters"
+    "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
+    "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
+    "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
+    "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
+    "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
+    "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters"
   ],
   "tomorrow_setup": [
     "להרחיב חיבורי נתונים רק במקורות שנותנים ערך יומי אמיתי.",
